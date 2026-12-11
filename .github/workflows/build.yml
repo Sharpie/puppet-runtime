@@ -81,7 +81,7 @@ on:
 jobs:
   build:
     if: ${{ !inputs.use_dev }}
-    uses: 'openvoxproject/shared-actions/.github/workflows/build_vanagon.yml@main'
+    uses: 'Sharpie/shared-actions/.github/workflows/build_vanagon.yml@debug'
     with:
       ref: ${{ inputs.ref }}
       project_name: ${{ inputs.project_name }}
@@ -92,7 +92,7 @@ jobs:
     secrets: inherit
   build_dev:
     if: ${{ inputs.use_dev }}
-    uses: 'openvoxproject/shared-actions/.github/workflows/build_vanagon.yml@dev'
+    uses: 'Sharpie/shared-actions/.github/workflows/build_vanagon.yml@dev'
     with:
       ref: ${{ inputs.ref }}
       project_name: ${{ inputs.project_name }}
